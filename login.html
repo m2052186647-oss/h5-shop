@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>登录注册 - MyShop</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .auth-container { max-width: 400px; margin: 50px auto; padding: 20px; border: 1px solid #eee; border-radius: 10px; }
+    .auth-container h2 { margin-bottom: 20px; }
+    .auth-container input { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ddd; border-radius: 5px; }
+    .auth-container .btn { width: 100%; }
+    .toggle { text-align: center; margin-top: 10px; }
+    .toggle a { color: #000; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">MyShop</div>
+    <nav>
+      <a href="index.html">首页</a>
+      <a href="cart.html">购物车</a>
+      <a href="login.html">登录</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="auth-container" id="loginForm">
+      <h2>登录</h2>
+      <input type="email" placeholder="邮箱">
+      <input type="password" placeholder="密码">
+      <button class="btn" onclick="login()">登录</button>
+      <div class="toggle">
+        没有账号？ <a href="#" onclick="toggleForm()">去注册</a>
+      </div>
+    </div>
+
+    <div class="auth-container" id="registerForm" style="display:none;">
+      <h2>注册</h2>
+      <input type="text" placeholder="用户名">
+      <input type="email" placeholder="邮箱">
+      <input type="password" placeholder="密码">
+      <button class="btn" onclick="register()">注册</button>
+      <div class="toggle">
+        已有账号？ <a href="#" onclick="toggleForm()">去登录</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 MyShop</p>
+  </footer>
+
+  <script>
+    function toggleForm() {
+      const loginForm = document.getElementById('loginForm');
+      const registerForm = document.getElementById('registerForm');
+      loginForm.style.display = loginForm.style.display === 'none' ? 'block' : 'none';
+      registerForm.style.display = registerForm.style.display === 'none' ? 'block' : 'none';
+    }
+    function login() {
+      alert('登录成功（这里接后端 API）');
+    }
+    function register() {
+      alert('注册成功（这里接后端 API）');
+    }
+  </script>
+</body>
+</html>

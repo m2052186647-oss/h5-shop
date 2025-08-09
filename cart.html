@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>购物车 - MyShop</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">MyShop</div>
+    <nav>
+      <a href="index.html">首页</a>
+      <a href="cart.html">购物车</a>
+      <a href="login.html">登录</a>
+    </nav>
+  </header>
+
+  <main class="cart">
+    <h1>购物车</h1>
+    <table>
+      <thead>
+        <tr>
+          <th>商品</th>
+          <th>价格</th>
+          <th>数量</th>
+          <th>小计</th>
+          <th>操作</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>极简白色杯子</td>
+          <td>￥99</td>
+          <td>1</td>
+          <td>￥99</td>
+          <td><button class="btn" style="background:#f00;" onclick="removeItem()">删除</button></td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="cart-total">
+      <p>总计：￥99</p>
+      <button class="btn" onclick="checkout()">去结算</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 MyShop</p>
+  </footer>
+
+  <script>
+    function removeItem() {
+      alert('已删除该商品');
+    }
+    function checkout() {
+      alert('跳转到支付页面（Stripe/PayPal 接入处）');
+    }
+  </script>
+</body>
+</html>
